@@ -1,0 +1,14 @@
+Put your seven audio files in this folder with exactly these names:
+
+  audio-1.mp3   The Imprints
+  audio-2.mp3   The Spectrum of Duality
+  audio-3.mp3   An Interdependent Existence (Giver & Taker)
+  audio-4.mp3   The Neural Network
+  audio-5.mp3   The Power of Present Moment Awareness
+  audio-6.mp3   Tu Kaun Hai? (The Observer)
+  audio-7.mp3   The Nasha of Spirituality (Mor Pankh)
+
+Tips:
+- Use mp3. Mono, 64 to 96 kbps is plenty for speech and keeps the page fast on a phone.
+- If a file is missing, that card shows "Audio coming soon." and nothing breaks.
+- You can delete this text file before you upload the folder; it does no harm if you leave it.
